@@ -2,7 +2,7 @@
 
 **A full-stack SaaS platform for construction inspections, safety coordination, and project management.**
 
-Site Inspection SaaS is an anonymized professional case study of a client-owned platform used by construction and safety-coordination teams to plan, execute, and report on-site inspections. It combines a modern web application with a dedicated mobile API for field inspectors.
+Site Inspection SaaS helps construction and safety-coordination teams plan, execute, and report on-site inspections. It combines a modern web application with a dedicated mobile API for field inspectors.
 
 **My contribution:** Laravel REST API development and Angular application features as part of a professional engineering team.  
 **Languages:** Dutch · English · French  
@@ -117,7 +117,7 @@ Page number and page size are maintained in the URL. Refreshing or returning to 
 
 ## Security and access control
 
-The application uses token-based authentication, optional time-based two-factor authentication, secure onboarding and password recovery workflows, server-side permission enforcement, and authentication rate limiting. The portfolio intentionally omits endpoint paths, credentials, production access details and security configurations.
+The application uses token-based authentication, optional time-based two-factor authentication, secure onboarding and password recovery workflows, server-side permission enforcement, and authentication rate limiting.
 
 ## Design principles
 
@@ -132,9 +132,9 @@ The application uses token-based authentication, optional time-based two-factor 
 
 This is an ongoing professional team project. Further development includes expanded planning and mobile workflows, alongside refinements driven by inspector and stakeholder feedback.
 
-My contribution focuses on Laravel API development and Angular application features. The platform's capabilities are described from the project brief; this showcase does not claim sole authorship, independently verified production metrics, or measured test results.
+Developed as part of a professional engineering team. My contributions focused on Laravel API development, Angular application features, and business workflow implementation.
 
-**Confidentiality:** The portfolio title is descriptive, not the original product or company name. The live platform URL, private repository names, source code, production data, internal paths and sensitive configuration are intentionally excluded. The diagrams are original, generalized illustrations of the workflow and architecture, not client screenshots.
+The diagrams are conceptual illustrations of the workflow and architecture, not application screenshots.
 
 ---
 
